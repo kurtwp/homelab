@@ -1,3 +1,3 @@
 # Cheat Sheets
 
-Where I keep all  my chear sheets
+Where I keep all my cheat sheets

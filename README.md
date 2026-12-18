@@ -34,29 +34,39 @@ I use my homelab to document and practice core skills, including:
 This documentation directly demonstrates my expertise in **Networking**<small>(VoIP & Data)</small>, **Troubleshooting**, **Virtualization**, and **Documentation**. Feel free to explore my setup and the code behind it!
 
 ---
-### Dive In: Labs and Configurations
+## Start here
 
-- The [/docs](docs) folder contains various equipment, default diagrams, and technical presentations.
-- The [/certs](certs) folder has the resourtces I used to achieve my JNCIA & CCNA certifications
-- The [/projects](projects) folder contains labs I set up and the steps and configuration files used to complete the labs.
-- My  [/Home Lab](projects/homeNetwork) Documentation pretaining to the **Evolution** of my Home Lab.
-- My  [/resume](resume)
+New to home labs? Welcome. Everything here is free to read and download, and you don't need a GitHub account. Click any link below to open it.
+
+### My lab write-ups
+
+Step-by-step notes from things I've built in my own lab.
+
+| Project | What you'll learn |
+|---|---|
+| [Evolution of my home network](projects/homeNetwork) | How my home network grew over time, with diagrams. |
+| [Kubernetes on mini PCs](projects/kubernetes) | Building a small k3s cluster on inexpensive mini PCs, one step at a time. |
+| [Ubuntu to Synology backups](projects/ubuntu_synology_rsync) | Backing up an Ubuntu machine to a Synology NAS with rsync. |
+| [Temporary NAS storage on Ubuntu](projects/nas) | Moving data off a NAS safely while it's being rebuilt. |
+| [Searching packet captures](projects/Wireshark/pcapSearch) | Finding a phone call or device in Wireshark capture files. |
+| [Fixing WMIC on Windows 11](projects/wmicError) | Putting the missing WMIC tool back on Windows 11. |
+| [Running AI models with Ollama](projects/Ollama) | Handy commands for running local AI models. |
+| [Google Apps Script database](projects/googleGS) | Using a Google Sheet as a simple database. |
+
+### My notes and cheat sheets
+
+- [Linux](docs/linuxCommands), [Windows](docs/cmdCommands) and [k3s](docs/k3s) command cheat sheets
+- [How I studied for the CCNA](certs/CCNA.md) and [the JNCIA](certs/JNCIA.md)
+- [Everything in the docs folder](docs), including my notes
+
+### Downloadable library
+
+I've also gathered free PDFs and study guides on networking, security, Linux and certifications. Most were written by other people, and credit belongs to their authors. They're sorted by topic in the [docs folder](docs). Click a file, then use the download button at the top right.
+
+### About me
+
+- My [resume](resume)
+- My website: [pasewaldt.com](https://pasewaldt.com)
 <!--
     -  The [/ansible](ansible) folder contains all playbooks for configuring services, managing users, and ensuring system compliance across my various servers.
--->
-
-
-<!--
-**kurtwp/kurtwp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 -->

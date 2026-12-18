@@ -1,6 +1,6 @@
 # Ubuntu 26.04 to Synology DS1522+ Rsync Backup Guide
-[![Build Status](https://img.shields.io/badge/Status-Operational-brightgreen)](your_ci_link)
-[![Version](https://img.shields.io/badge/Version-v1.0-blue)](LICENSE)
+![Build Status](https://img.shields.io/badge/Status-Operational-brightgreen)
+[![Version](https://img.shields.io/badge/Version-v1.0-blue)](../../LICENSE)
 
 <p align="center">
   <img src="img/ub_sys_rsy.png" alt="Image" width="60%">
