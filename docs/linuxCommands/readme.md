@@ -1,4 +1,4 @@
-## Linux Commnads
+## Linux Commands
 | Command      | Discription    |
 | ---          | ---            |
 [grep](grep.md) |Usefull **grep** commnad searches<br>

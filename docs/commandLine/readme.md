@@ -10,7 +10,7 @@ A collection of cheatsheets, scripts, and guides for command-line interfaces (**
 | Cisco Switch Backup Script using Netmiko.pdf | [Link](Cisco%20Switch%20Backup%20Script%20using%20Netmiko.pdf) |
 | CMD Commands.pdf | [Link](CMD%20Commands.pdf) |
 | COMMAND-LINE-CHEAT-SHEETS-Cisco- Juniper-Alcatel-Huawei.pdf | [Link](COMMAND-LINE-CHEAT-SHEETS-Cisco-Juniper-Alcatel-Huawei.pdf) |
-| juniper_cli_cheat_sheet-1.pdf | [Link](juniper_cli_cheat_sheet-1.pdf) |
+| juniper_cli_cheat_sheet.pdf | [Link](juniper_cli_cheat_sheet.pdf) |
 | juniper_cli_cheat_sheet.pdf | [Link](juniper_cli_cheat_sheet.pdf) |
 | Lecture 10 part 2_ SSH and OSI Model.pdf | [Link](Lecture%2010%20part%202_%20SSH%20and%20OSI%20Model.pdf) |
 | Passwordless SSH in Linux.pdf | [Link](Passwordless%20SSH%20in%20Linux.pdf) |
