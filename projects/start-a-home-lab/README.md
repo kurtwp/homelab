@@ -109,4 +109,4 @@ All free. No account needed.
 
 ---
 
-[⬅ Back to the home lab](../../) · [My website](https://pasewaldt.com) · [Subscribe on YouTube](https://www.youtube.com/@kurtpasewaldt?sub_confirmation=1)
+[⬅ Back to the home lab](../../) · [My website](https://pasewaldt.com) · [Prompts from my AI videos](https://github.com/kurtwp/claude-videos) · [Subscribe on YouTube](https://www.youtube.com/@kurtpasewaldt?sub_confirmation=1)

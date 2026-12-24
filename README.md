@@ -81,6 +81,7 @@ I've also gathered free PDFs and study guides on networking, security, Linux and
 
 - My [resume](resume)
 - My website: [pasewaldt.com](https://pasewaldt.com)
+- Prompts and files from my AI videos: [claude-videos](https://github.com/kurtwp/claude-videos)
 <!--
     -  The [/ansible](ansible) folder contains all playbooks for configuring services, managing users, and ensuring system compliance across my various servers.
 -->
