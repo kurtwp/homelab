@@ -38,12 +38,26 @@ This documentation directly demonstrates my expertise in **Networking**<small>(V
 
 New to home labs? Welcome. Everything here is free to read and download, and you don't need a GitHub account. Click any link below to open it.
 
+### 🎬 Watch the tour first
+
+<a href="https://youtu.be/Jej3GBkAPfc"><img src="projects/start-a-home-lab/img/thumbnail.jpg" width="480" align="right" alt="Watch on YouTube: Start a Home Lab. No rack. No problem."></a>
+
+**[Start a Home Lab: No Rack, No Expensive Hardware, No Problem](https://youtu.be/Jej3GBkAPfc)**
+
+A four-minute tour of my lab, on a plain wall shelf and in an ordinary TV cabinet, and three easy steps to start your own.
+
+- [▶ Watch it on YouTube](https://youtu.be/Jej3GBkAPfc)
+- [Chapters, gear list and every link from the video](projects/start-a-home-lab)
+
+<br clear="right">
+
 ### My lab write-ups
 
 Step-by-step notes from things I've built in my own lab.
 
 | Project | What you'll learn |
 |---|---|
+| [Start a home lab](projects/start-a-home-lab) 🎬 | What a home lab is, what's in mine, what it cost, and three easy steps. With video. |
 | [Evolution of my home network](projects/homeNetwork) | How my home network grew over time, with diagrams. |
 | [Kubernetes on mini PCs](projects/kubernetes) | Building a small k3s cluster on inexpensive mini PCs, one step at a time. |
 | [Ubuntu to Synology backups](projects/ubuntu_synology_rsync) | Backing up an Ubuntu machine to a Synology NAS with rsync. |
