@@ -64,7 +64,7 @@ Step-by-step notes from things I've built in my own lab.
 | [Temporary NAS storage on Ubuntu](projects/nas) | Moving data off a NAS safely while it's being rebuilt. |
 | [Searching packet captures](projects/Wireshark/pcapSearch) | Finding a phone call or device in Wireshark capture files. |
 | [Fixing WMIC on Windows 11](projects/wmicError) | Putting the missing WMIC tool back on Windows 11. |
-| [Running AI models with Ollama](projects/Ollama) | Handy commands for running local AI models. |
+| [Running AI models with Ollama](projects/Ollama) 🎬 | Setting up a local AI server on Ubuntu, and how its speed compares with Windows 11. With video. |
 | [Google Apps Script database](projects/googleGS) | Using a Google Sheet as a simple database. |
 
 ### My notes and cheat sheets
