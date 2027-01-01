@@ -39,7 +39,7 @@ Tokens per second (Ollama's "eval rate"). Higher is better.
 | Dock | Minisforum DEG1, connected by OCuLink |
 | Power supply for the dock | 750 W |
 
-[Part 1](https://youtu.be/iP7V5ckdDJI) shows how it all goes together.
+[Part 1](https://youtu.be/iP7V5ckdDJI) shows how all the parts go together.
 
 ## 🎞️ Chapters
 
