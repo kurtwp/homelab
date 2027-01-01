@@ -63,7 +63,7 @@ Click a time to jump straight to that part of Part 2.
 
 ### 1. Install Ubuntu Server 26.04
 
-Boot from the installer USB. These are the choices I made:
+Boot from the installer USB. Below are the choices I made:
 
 - **Ubuntu Server**, the full version, not minimized
 - A **static IP address**, so the server is always in the same place
